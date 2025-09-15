@@ -1,0 +1,3 @@
+# PowerBi-Practise
+
+This project focused on analyzing and visualizing café-related data using Power BI. I gathered raw data from multiple Excel files, cleaned and transformed it to ensure accuracy, and built interactive dashboards to highlight key insights. The project explored trends in sales, product performance, customer preferences, and overall business operations. Using Power BI’s data modeling capabilities, I connected and structured the datasets, applied DAX measures, and created visually engaging reports with filters, slicers, and drill-through features. The final dashboards provide a clear, user-friendly view of café performance, enabling better decision-making and helping stakeholders identify growth opportunities and optimize operations.
